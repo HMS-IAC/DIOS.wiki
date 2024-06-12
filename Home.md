@@ -18,10 +18,10 @@ We hope these tools prove useful and significantly enhance both your image analy
 - Napari
 - Ilastik
 - Plantseg
-![](https://github.com/HMS-IAC/DIOS/blob/04d0c23528b17abdb12a381800dd84e73dc2cd95/assets/logos/cellpose3.png)
+
 <p float="left">
     <img src="assets/logos/fiji.png" width="100" />
-    <img src="assets/logos/qupath.png" width="100" />
+    <img src="https://github.com/HMS-IAC/DIOS/blob/04d0c23528b17abdb12a381800dd84e73dc2cd95/assets/logos/cellpose3.png" width="100" />
     <img src="assets/logos/cellpose3.png" width="100" />
     <img src="assets/logos/napari.png" width="100" />
     <img src="assets/logos/ilastik.png" width="100" />
