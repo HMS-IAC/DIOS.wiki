@@ -28,7 +28,8 @@ We hope these tools prove useful and significantly enhance both your image analy
     <img src="https://github.com/HMS-IAC/DIOS/blob/04d0c23528b17abdb12a381800dd84e73dc2cd95/assets/logos/plantseg.png" width="100" />
 </p>
 
-*If you have a software request, please feel free to [contact us].*
+*If you have a software request, please feel free to ![contact us](#contact-us).*
+
 
 ---
 
@@ -264,6 +265,14 @@ source activate cellpose
     </code></pre>
   </details>
 </div>
+
+---
+
+# Contact us
+
+<aside style="background-color: #f0f0f0; padding: 10px; border-radius: 5px; display: flex; align-items: center;">
+    <a href="mailto:iac@hms.harvard.edu" style="font-size: 1.2em;">iac@hms.harvard.edu</a>
+</aside>
 
 ---
 
