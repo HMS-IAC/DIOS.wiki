@@ -20,12 +20,12 @@ We hope these tools prove useful and significantly enhance both your image analy
 - Plantseg
 
 <p float="left">
-    <img src="[assets/logos/fiji.png](https://github.com/HMS-IAC/DIOS/blob/04d0c23528b17abdb12a381800dd84e73dc2cd95/assets/logos/fiji.png)" width="100" />
+    <img src="https://github.com/HMS-IAC/DIOS/blob/04d0c23528b17abdb12a381800dd84e73dc2cd95/assets/logos/fiji.png" width="100" />
+    <img src="https://github.com/HMS-IAC/DIOS/blob/04d0c23528b17abdb12a381800dd84e73dc2cd95/assets/logos/qupath.png" width="100" />
     <img src="https://github.com/HMS-IAC/DIOS/blob/04d0c23528b17abdb12a381800dd84e73dc2cd95/assets/logos/cellpose3.png" width="100" />
-    <img src="assets/logos/cellpose3.png" width="100" />
-    <img src="assets/logos/napari.png" width="100" />
-    <img src="assets/logos/ilastik.png" width="100" />
-    <img src="assets/logos/plantseg.png" width="100" />
+    <img src="https://github.com/HMS-IAC/DIOS/blob/04d0c23528b17abdb12a381800dd84e73dc2cd95/assets/logos/napari.png" width="100" />
+    <img src="https://github.com/HMS-IAC/DIOS/blob/04d0c23528b17abdb12a381800dd84e73dc2cd95/assets/logos/ilastik.png" width="100" />
+    <img src="https://github.com/HMS-IAC/DIOS/blob/04d0c23528b17abdb12a381800dd84e73dc2cd95/assets/logos/plantseg.png" width="100" />
 </p>
 
 *If you have a software request, please feel free to [contact us].*
@@ -49,7 +49,7 @@ srun --pty -p interactive -t 0-4:00 --mem 16g bash
 
 <details>
 <summary style="display: flex; align-items: center; font-size: 1.5em; font-weight: bold;">
-    <img src="[assets/logos/fiji.png](https://github.com/HMS-IAC/DIOS/blob/04d0c23528b17abdb12a381800dd84e73dc2cd95/assets/logos/fiji.png)" width="2%" style="margin-right: 10px;" alt="Fiji Logo"/>Fiji / ImageJ
+    <img src="https://github.com/HMS-IAC/DIOS/blob/04d0c23528b17abdb12a381800dd84e73dc2cd95/assets/logos/fiji.png" width="2%" style="margin-right: 10px;" alt="Fiji Logo"/>Fiji / ImageJ
   </summary>
 
 
@@ -77,7 +77,7 @@ or
 
 <details>
 <summary style="display: flex; align-items: center; font-size: 1.5em; font-weight: bold;">
-    <img src="assets/logos/qupath.png" width="2%" style="margin-right: 10px;" alt="QuPath Logo"/>QuPath
+    <img src="https://github.com/HMS-IAC/DIOS/blob/04d0c23528b17abdb12a381800dd84e73dc2cd95/assets/logos/qupath.png" width="2%" style="margin-right: 10px;" alt="QuPath Logo"/>QuPath
   </summary>
 
 
@@ -105,7 +105,7 @@ or
 
 <details>
 <summary style="display: flex; align-items: center; font-size: 1.5em; font-weight: bold;">
-    <img src="[assets/logos/cellpose3.png](https://github.com/HMS-IAC/DIOS/blob/04d0c23528b17abdb12a381800dd84e73dc2cd95/assets/logos/cellpose3.png)" width="2%" style="margin-right: 10px;" alt="CellPose Logo"/>CellPose 3.0
+    <img src="https://github.com/HMS-IAC/DIOS/blob/04d0c23528b17abdb12a381800dd84e73dc2cd95/assets/logos/cellpose3.png" width="2%" style="margin-right: 10px;" alt="CellPose Logo"/>CellPose 3.0
   </summary>
 
 
@@ -133,7 +133,7 @@ or
 
 <details>
 <summary style="display: flex; align-items: center; font-size: 1.5em; font-weight: bold;">
-    <img src="assets/logos/napari.png" width="2%" style="margin-right: 10px;" alt="Napari Logo"/>Napari
+    <img src="https://github.com/HMS-IAC/DIOS/blob/04d0c23528b17abdb12a381800dd84e73dc2cd95/assets/logos/napari.png" width="2%" style="margin-right: 10px;" alt="Napari Logo"/>Napari
   </summary>
 
 
@@ -161,7 +161,7 @@ or
 
 <details>
 <summary style="display: flex; align-items: center; font-size: 1.5em; font-weight: bold;">
-    <img src="assets/logos/ilastik.png" width="2%" style="margin-right: 10px;" alt="Ilastik Logo"/>Ilastik
+    <img src="https://github.com/HMS-IAC/DIOS/blob/04d0c23528b17abdb12a381800dd84e73dc2cd95/assets/logos/ilastik.png" width="2%" style="margin-right: 10px;" alt="Ilastik Logo"/>Ilastik
   </summary>
 
 
@@ -189,7 +189,7 @@ or
 
 <details>
 <summary style="display: flex; align-items: center; font-size: 1.5em; font-weight: bold;">
-    <img src="assets/logos/plantseg.png" width="2%" style="margin-right: 10px;" alt="PlantSeg Logo"/>PlantSeg
+    <img src="https://github.com/HMS-IAC/DIOS/blob/04d0c23528b17abdb12a381800dd84e73dc2cd95/assets/logos/plantseg.png" width="2%" style="margin-right: 10px;" alt="PlantSeg Logo"/>PlantSeg
   </summary>
 
 
@@ -270,5 +270,5 @@ source activate cellpose
 # Funding
 ### This project is funded and supported by:
 <p float="left">
-<img src="assets/logos/hms-ccb.png" width="50%" style="margin-right: 10px;" alt="Funding logo"/>
+<img src="https://github.com/HMS-IAC/DIOS/blob/04d0c23528b17abdb12a381800dd84e73dc2cd95/assets/logos/hms-ccb.png" width="50%" style="margin-right: 10px;" alt="Funding logo"/>
 </p>
