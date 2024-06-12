@@ -28,7 +28,7 @@ We hope these tools prove useful and significantly enhance both your image analy
     <img src="https://github.com/HMS-IAC/DIOS/blob/04d0c23528b17abdb12a381800dd84e73dc2cd95/assets/logos/plantseg.png" width="100" />
 </p>
 
-*If you have a software request, please feel free to ![contact us](#contact-us).*
+*If you have a software request, please feel free to [contact us](#contact-us).*
 
 
 ---
