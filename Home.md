@@ -20,7 +20,7 @@ We hope these tools prove useful and significantly enhance both your image analy
 - Plantseg
 
 <p float="left">
-    <img src="assets/logos/fiji.png" width="100" />
+    <img src="[assets/logos/fiji.png](https://github.com/HMS-IAC/DIOS/blob/04d0c23528b17abdb12a381800dd84e73dc2cd95/assets/logos/fiji.png)" width="100" />
     <img src="https://github.com/HMS-IAC/DIOS/blob/04d0c23528b17abdb12a381800dd84e73dc2cd95/assets/logos/cellpose3.png" width="100" />
     <img src="assets/logos/cellpose3.png" width="100" />
     <img src="assets/logos/napari.png" width="100" />
@@ -49,7 +49,7 @@ srun --pty -p interactive -t 0-4:00 --mem 16g bash
 
 <details>
 <summary style="display: flex; align-items: center; font-size: 1.5em; font-weight: bold;">
-    <img src="assets/logos/fiji.png" width="2%" style="margin-right: 10px;" alt="Fiji Logo"/>Fiji / ImageJ
+    <img src="[assets/logos/fiji.png](https://github.com/HMS-IAC/DIOS/blob/04d0c23528b17abdb12a381800dd84e73dc2cd95/assets/logos/fiji.png)" width="2%" style="margin-right: 10px;" alt="Fiji Logo"/>Fiji / ImageJ
   </summary>
 
 
@@ -105,7 +105,7 @@ or
 
 <details>
 <summary style="display: flex; align-items: center; font-size: 1.5em; font-weight: bold;">
-    <img src="assets/logos/cellpose3.png" width="2%" style="margin-right: 10px;" alt="CellPose Logo"/>CellPose 3.0
+    <img src="[assets/logos/cellpose3.png](https://github.com/HMS-IAC/DIOS/blob/04d0c23528b17abdb12a381800dd84e73dc2cd95/assets/logos/cellpose3.png)" width="2%" style="margin-right: 10px;" alt="CellPose Logo"/>CellPose 3.0
   </summary>
 
 
